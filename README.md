@@ -20,7 +20,9 @@
 
 ## 演示视频
 
-[下载演示视频（MP4）](https://github.com/Keikiwa/EnglishBreakfast/releases/download/v1.0/The-Full-English.mp4) · 56.25 秒 · 1080p / 60 fps · [Release v1.0](https://github.com/Keikiwa/EnglishBreakfast/releases/tag/v1.0)
+https://github.com/user-attachments/assets/a3b4fdcf-e37d-4824-ac21-d6529cc3f3dc
+
+<sub>[1080p / 60 fps 原画质下载 · Release v1.0](https://github.com/Keikiwa/EnglishBreakfast/releases/download/v1.0/The-Full-English.mp4)</sub>
 
 ## 技术栈
 
